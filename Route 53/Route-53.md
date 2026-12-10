@@ -358,3 +358,42 @@ Mặc định thì bạn cũng có sẵn 2 records
 <img width="1872" height="252" alt="image" src="https://github.com/user-attachments/assets/9306dc03-778a-4b8d-b2b1-4df7717212ba" />
 
 <img width="2153" height="219" alt="image" src="https://github.com/user-attachments/assets/81de29d5-5f10-45d7-a2c1-30d38ceea6f3" />
+
+3. Setting subdomain sử dụng https
+Để sử dụng https ta sẽ thực hiện các công việc sau:
+  Add rule cho security group của ALB, cho phép access port 443 từ internet
+  Create Certificate sử dụng Certificate Manager (ACM)
+  Add thêm 1 Listener cho ALB
+
+Add rule cho security group của ALB, cho phép access port 443 từ internet
+<img width="1439" height="1274" alt="image" src="https://github.com/user-attachments/assets/4fa5ab12-df16-4e20-ac3f-287bb34a4395" />
+
+<img width="1457" height="1383" alt="image" src="https://github.com/user-attachments/assets/36a17db2-82d7-4d4a-b2d1-1c5e69d14a44" />
+
+Save changes
+
+Create Certificate sử dụng Certificate Manager (ACM)
+Tại Console của AWS Certificate Manager -> Click Request certificate -> Next
+
+<img width="1447" height="883" alt="image" src="https://github.com/user-attachments/assets/3af80ef8-a474-440c-bcad-19f94b01f658" />
+
+<img width="1424" height="1011" alt="image" src="https://github.com/user-attachments/assets/d4b3fa07-2d43-4877-a701-b592dc9181e6" />
+
+<img width="2545" height="1457" alt="image" src="https://github.com/user-attachments/assets/bd427e10-7df6-48ad-924b-dda7100f302e" />
+
+  Fully qualified domain name: alb.{your-domain}
+  Validation method: DNS validation - recommended
+  Nhấn Request
+
+Click Create record on Route53
+<img width="1452" height="1160" alt="image" src="https://github.com/user-attachments/assets/6315d5f6-a144-4883-a82f-e3bcc838c721" />
+
+<img width="1419" height="715" alt="image" src="https://github.com/user-attachments/assets/b02869ca-12c3-4eeb-a5be-606368200e77" />
+
+<img width="1482" height="1406" alt="image" src="https://github.com/user-attachments/assets/fd848c0d-a3a7-4917-90af-41ab4593b5c7" />
+
+Quay về lại trang Certificates, Nếu Status vẫn chưa ở trang thái Issued thì bạn đợi tầm vài giây hoặc nhấn refresh
+
+<img width="1450" height="654" alt="image" src="https://github.com/user-attachments/assets/d23c87bf-af94-4955-82d3-28fcfffdb850" />
+
+Vậy là đã hoàn thành bước tạo Certificate
