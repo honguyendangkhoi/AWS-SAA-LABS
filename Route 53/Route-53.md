@@ -394,6 +394,33 @@ Click Create record on Route53
 
 Quay về lại trang Certificates, Nếu Status vẫn chưa ở trang thái Issued thì bạn đợi tầm vài giây hoặc nhấn refresh
 
-<img width="1450" height="654" alt="image" src="https://github.com/user-attachments/assets/d23c87bf-af94-4955-82d3-28fcfffdb850" />
-
 Vậy là đã hoàn thành bước tạo Certificate
+
+Add thêm 1 Listener cho ALB
+
+Vào Console EC2 -> Load balancers -> Chọn d-alb-DVA-web-server-alb. Click Tab Listeners and rules -> Add listener
+
+<img width="1482" height="1439" alt="image" src="https://github.com/user-attachments/assets/410dd5a8-75cd-4994-b0f2-475af6838e1b" />
+
+Setting như hình: (Chọn Protocol, Target group, Certificate (from ACM))
+
+<img width="1424" height="1362" alt="image" src="https://github.com/user-attachments/assets/e712b703-965c-4738-9959-c1ccc17bc33f" />
+
+<img width="1419" height="1393" alt="image" src="https://github.com/user-attachments/assets/b4f38af1-5879-49a0-a9eb-b160c56c07c8" />
+
+Nhấn Add và kết quả chúng ta đã thêm 1 Listener
+
+Truy cập https://alb.{your-domain}
+
+<img width="1400" height="1655" alt="image" src="https://github.com/user-attachments/assets/b99d4505-b292-4b29-a1eb-b342b677ae81" />
+
+Vào Application Load Balancer → Delete Load Balancer đã tạo
+<img width="1400" height="1354" alt="image" src="https://github.com/user-attachments/assets/32841462-306b-4d77-9386-b56aed44e6f6" />
+
+Delete rule https của ALB Security group
+<img width="1401" height="1448" alt="image" src="https://github.com/user-attachments/assets/a2a07d7c-352b-4e74-86e5-ef91c064d2bd" />
+
+<img width="1400" height="1434" alt="image" src="https://github.com/user-attachments/assets/2e46b371-1180-4db5-99b6-725c21eaca44" />
+
+Delete Certificate
+<img width="1400" height="1439" alt="image" src="https://github.com/user-attachments/assets/a7bdfb2b-9229-4add-810b-301179bdda40" />
