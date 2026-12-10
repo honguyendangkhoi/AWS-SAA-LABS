@@ -424,3 +424,10 @@ Delete rule https của ALB Security group
 
 Delete Certificate
 <img width="1400" height="1439" alt="image" src="https://github.com/user-attachments/assets/a7bdfb2b-9229-4add-810b-301179bdda40" />
+
+Delete 2 record trong hosted zone
+<img width="1400" height="1432" alt="image" src="https://github.com/user-attachments/assets/0c9bd329-e0c4-4aee-82d0-cdf97d579564" />
+
+Delete CloudFormation Template
+<img width="1400" height="1495" alt="image" src="https://github.com/user-attachments/assets/7518dfbb-64b1-4fd3-b65b-0d24af554243" />
+
