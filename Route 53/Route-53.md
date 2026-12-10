@@ -5,9 +5,11 @@ Chúng ta sẽ xây dựng kiến trúc trên gồm 3 phần
 VPC, Subnet, Load Balancer, EC2, etc...
 Setting Route53: Configuring ALIAS record
 Config để có thể truy cập bằng https
+
 1. Xây dựng VPC, Subnet, Load Balancer, EC2, etc...
 Để nhanh chóng xây dựng kiến trúc gồm VPC, Subnet, Load Balancer, EC2, etc... Chúng ta sẽ sử dụng CloudFormation với Template sau.
 
+```
 AWSTemplateFormatVersion: 2010-09-09
 Description: Create VPC, ALB, EC2 Stack
 Parameters:
@@ -273,10 +275,13 @@ Resources:
       - !Ref PublicSubnet2
       SecurityGroups:
         - !GetAtt ELBSecurityGroup.GroupId
+```
 
+<img width="1237" height="537" alt="image" src="https://github.com/user-attachments/assets/e621926c-6692-40cd-873d-c3a0c3a43d49" />
 
+<img width="1247" height="538" alt="image" src="https://github.com/user-attachments/assets/ae28bbc9-7406-4387-b943-e9902fef37b9" />
 
-
+<img width="1225" height="513" alt="image" src="https://github.com/user-attachments/assets/b49fa986-4b43-46bf-b441-5d0562ca3adb" />
 
 Mô tả các resource được tạo
 VPC
@@ -313,10 +318,15 @@ TargetGroup
 
 Application Load Balancer
 
+<img width="1243" height="625" alt="image" src="https://github.com/user-attachments/assets/86ae893b-4617-42b1-aa51-985d4fe96a83" />
 
-
+<img width="1248" height="599" alt="image" src="https://github.com/user-attachments/assets/29e03cc6-1321-4056-b0af-943dda2be4e7" />
 
 Next cho đến khi hoàn thành việc tạo Stack
+
+<img width="1233" height="646" alt="image" src="https://github.com/user-attachments/assets/0d9e5fd4-ed6d-4e63-9467-b8ec42518992" />
+
+<img width="1155" height="781" alt="image" src="https://github.com/user-attachments/assets/f0172aff-385a-4e32-9773-d2dcbcdbdf5b" />
 
 
 
@@ -340,3 +350,6 @@ Mặc định thì bạn cũng có sẵn 2 records
 -   Load Balancer đã tạo ở trên
 - Create record
 
+<img width="1207" height="1033" alt="image" src="https://github.com/user-attachments/assets/8eea6742-e720-4736-a532-85068801a473" />
+
+Truy cập http://alb.{your-domain}
