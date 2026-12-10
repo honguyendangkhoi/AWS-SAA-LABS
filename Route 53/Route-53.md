@@ -352,4 +352,9 @@ Mặc định thì bạn cũng có sẵn 2 records
 
 <img width="1207" height="1033" alt="image" src="https://github.com/user-attachments/assets/8eea6742-e720-4736-a532-85068801a473" />
 
-Truy cập http://alb.{your-domain}
+3. Truy cập http://alb.{your-domain}
+<img width="1063" height="113" alt="image" src="https://github.com/user-attachments/assets/accb6923-ae8e-4d1a-81d3-092dd7d2f2dc" />
+
+<img width="1872" height="252" alt="image" src="https://github.com/user-attachments/assets/9306dc03-778a-4b8d-b2b1-4df7717212ba" />
+
+<img width="2153" height="219" alt="image" src="https://github.com/user-attachments/assets/81de29d5-5f10-45d7-a2c1-30d38ceea6f3" />
